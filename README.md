@@ -1,4 +1,4 @@
-# 🛡️ Kule Savunma Oyunu (Tower Defense)
+# 🛡️ Kule Savunma Oyunu
 
 **Sakarya Üniversitesi - Bilişim Sistemleri Mühendisliği**
 **Nesneye Dayalı Programlama (NDP) Dersi Dönem Projesi**
