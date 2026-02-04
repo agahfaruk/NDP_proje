@@ -1,0 +1,10 @@
+C:\Users\kucuk\Desktop\Kule_Oyunu\obj\Debug\Kule_Oyunu.csproj.AssemblyReference.cache
+C:\Users\kucuk\Desktop\Kule_Oyunu\obj\Debug\Kule_Oyunu.Properties.Resources.resources
+C:\Users\kucuk\Desktop\Kule_Oyunu\obj\Debug\Kule_Oyunu.csproj.GenerateResource.cache
+C:\Users\kucuk\Desktop\Kule_Oyunu\obj\Debug\Kule_Oyunu.csproj.CoreCompileInputs.cache
+C:\Users\kucuk\Desktop\Kule_Oyunu\bin\Debug\Kule_Oyunu.exe.config
+C:\Users\kucuk\Desktop\Kule_Oyunu\bin\Debug\Kule_Oyunu.exe
+C:\Users\kucuk\Desktop\Kule_Oyunu\bin\Debug\Kule_Oyunu.pdb
+C:\Users\kucuk\Desktop\Kule_Oyunu\obj\Debug\Kule_Oyunu.exe
+C:\Users\kucuk\Desktop\Kule_Oyunu\obj\Debug\Kule_Oyunu.pdb
+C:\Users\kucuk\Desktop\Kule_Oyunu\obj\Debug\Kule_Oyunu.exe.config
